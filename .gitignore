@@ -2,7 +2,6 @@
 .DS_Store
 *.local
 *.log*
-package-lock.json
 *.tgz
 
 # Dist
